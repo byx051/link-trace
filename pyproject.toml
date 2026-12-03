@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "link-trace"
+version = "1.0.0"
+description = "follow a link hop by hop through every redirect and flag phishing tricks"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "byx" }]
+requires-python = ">=3.9"
+keywords = ["url", "redirect", "phishing", "osint", "security", "shortener", "unshorten"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Information Technology",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Security",
+  "Topic :: Utilities",
+]
+dependencies = []
+
+[project.scripts]
+link-trace = "link_trace.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/byx051/link-trace"
+Source = "https://github.com/byx051/link-trace"
+Issues = "https://github.com/byx051/link-trace/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
