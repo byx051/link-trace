@@ -1,8 +1,8 @@
 # link-trace
 
 <p>
-  <a href="https://pypi.org/project/link-trace/"><img src="https://img.shields.io/pypi/v/link-trace?style=flat-square&labelColor=000&color=222&label=pypi" alt="pypi"></a>
-  <a href="https://pypi.org/project/link-trace/"><img src="https://img.shields.io/pypi/pyversions/link-trace?style=flat-square&labelColor=000&color=222" alt="python"></a>
+  <a href="https://pypi.org/project/link-trace-cli/"><img src="https://img.shields.io/pypi/v/link-trace-cli?style=flat-square&labelColor=000&color=222&label=pypi" alt="pypi"></a>
+  <a href="https://pypi.org/project/link-trace-cli/"><img src="https://img.shields.io/pypi/pyversions/link-trace-cli?style=flat-square&labelColor=000&color=222" alt="python"></a>
   <a href="https://github.com/byx051/link-trace/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/byx051/link-trace/ci.yml?style=flat-square&labelColor=000&label=tests" alt="tests"></a>
   <img src="https://img.shields.io/badge/dependencies-0-222?style=flat-square&labelColor=000" alt="zero dependencies">
   <img src="https://img.shields.io/github/license/byx051/link-trace?style=flat-square&labelColor=000&color=222" alt="license">
@@ -11,7 +11,7 @@
 see where a link really goes before you click it. link-trace follows every redirect hop by hop, without running any of the page's code, and flags the tricks phishing links use.
 
 ```bash
-pip install link-trace
+pip install link-trace-cli
 ```
 
 ```
